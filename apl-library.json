@@ -1,0 +1,20 @@
+{
+  "name": "openstack",
+  "package": "openstacksdk",
+  "version": "1.0.0",
+  "title": "مكتبة openstack — أوبن ستاك للغة APL",
+  "description": "أوبن ستاك. كلمات عربية للغة APL تلف حزمة openstack.",
+  "entry": "openstack_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openstacksdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openstack"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openstack"
+}
