@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة openstack للغة APL
 
 أوبن ستاك. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openstack`.
